@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urirun-connector-adopt"
+version = "0.1.0"
+description = "Adopt local apps, APIs, libraries, services and Docker projects into URI integration plans"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "if-uri" }]
+dependencies = [
+  "urirun>=0.4.14",
+  "tomli>=2; python_version<'3.11'",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+yaml = ["PyYAML>=6"]
+
+[project.scripts]
+urirun-adopt = "urirun_connector_adopt.core:main"
+
+[project.entry-points."urirun.bindings"]
+adopt = "urirun_connector_adopt.core:urirun_bindings"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["urirun_connector_adopt*"]
+
+[tool.setuptools.package-data]
+urirun_connector_adopt = ["connector.manifest.json"]

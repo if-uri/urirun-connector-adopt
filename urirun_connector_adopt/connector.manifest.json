@@ -1,0 +1,55 @@
+{
+  "id": "adopt",
+  "name": "URI Adopt",
+  "status": "available",
+  "category": "Integration",
+  "summary": "Inspect local apps, APIs, libraries, services and Docker projects and return URI adoption plans.",
+  "description": "URI Adopt is a discovery connector for the urirun ecosystem. It reads local project metadata such as pyproject.toml, package.json, manifest.yaml, OpenAPI files, Dockerfile and compose files, classifies the project into integration groups, and returns a safe plan for connector/service generation. It does not execute unknown software by itself.",
+  "useCases": [
+    "Adopt tellmesh URI capability packs into urirun.",
+    "Wrap semcod CLI/MCP libraries as URI connectors.",
+    "Expose wronai OCR/image/browser tools through URI flow plans.",
+    "Classify Docker, service, desktop, mobile and browser SDK projects before generating a connector."
+  ],
+  "flowExample": [
+    "adopt://host/project/query/inspect",
+    "adopt://host/project/query/plan",
+    "adopt://host/projects/query/scan"
+  ],
+  "requires": [
+    "python>=3.10"
+  ],
+  "install": {
+    "mode": "urirun-extra",
+    "pipSpec": "urirun-connector-adopt @ git+https://github.com/if-uri/urirun-connector-adopt.git@v0.1.0"
+  },
+  "provenance": "verified",
+  "publisher": {
+    "name": "if-uri",
+    "url": "https://ifuri.com",
+    "github": "https://github.com/if-uri"
+  },
+  "docsUrl": "https://github.com/if-uri/urirun-connector-adopt",
+  "keywords": [
+    "adopt",
+    "connector",
+    "service",
+    "docker",
+    "api",
+    "desktop",
+    "mobile",
+    "library",
+    "uri"
+  ],
+  "uriSchemes": [
+    "adopt"
+  ],
+  "routes": [
+    "adopt://host/project/query/inspect",
+    "adopt://host/project/query/plan",
+    "adopt://host/projects/query/scan"
+  ],
+  "adapterKinds": [
+    "local-function"
+  ]
+}
