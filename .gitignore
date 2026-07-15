@@ -6,3 +6,4 @@ build/
 dist/
 .venv/
 venv/
+.code2llm_cache
