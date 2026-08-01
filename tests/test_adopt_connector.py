@@ -9,7 +9,8 @@ from urirun_connector_adopt import connector_manifest, inspect_project, plan_pro
 ROUTE_INSPECT = "adopt://host/project/query/inspect"
 ROUTE_PLAN = "adopt://host/project/query/plan"
 ROUTE_SCAN = "adopt://host/projects/query/scan"
-ALL_ROUTES = {ROUTE_INSPECT, ROUTE_PLAN, ROUTE_SCAN}
+ROUTE_DOCTOR = "adopt://host/doctor/query/report"
+ALL_ROUTES = {ROUTE_INSPECT, ROUTE_PLAN, ROUTE_SCAN, ROUTE_DOCTOR}
 
 
 def test_bindings_compile_and_manifest_is_serializable() -> None:

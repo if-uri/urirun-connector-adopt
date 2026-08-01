@@ -45,6 +45,7 @@
     "adopt"
   ],
   "routes": [
+    "adopt://host/doctor/query/report",
     "adopt://host/project/query/inspect",
     "adopt://host/project/query/plan",
     "adopt://host/projects/query/scan"
